@@ -5,7 +5,6 @@
   --border: #e6e3da;
   --accent: #2f6f5e;
   --accent-soft: #bcd6cc;
-  --todo: #b45309;
   --serif: "Instrument Serif", Georgia, serif;
   --sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: ui-monospace, "SF Mono", Consolas, monospace;
@@ -15,13 +14,13 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #101311; --text: #eceee9; --muted: #9aa096; --border: #232823;
-    --accent: #7cc4a8; --accent-soft: #2c4a3f; --todo: #fb923c;
+    --accent: #7cc4a8; --accent-soft: #2c4a3f;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #101311; --text: #eceee9; --muted: #9aa096; --border: #232823;
-  --accent: #7cc4a8; --accent-soft: #2c4a3f; --todo: #fb923c;
+  --accent: #7cc4a8; --accent-soft: #2c4a3f;
   color-scheme: dark;
 }
 
@@ -88,8 +87,11 @@ ul.plain span { display: block; color: var(--muted); font-size: .9rem; }
 
 footer { padding-top: 1.5rem; padding-bottom: 2.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .875rem; text-align: center; }
 
-/* Placeholders to fill in. Delete these rules once every .todo is gone. */
-.todo { outline: 1px dashed var(--todo); outline-offset: 3px; color: var(--todo); }
+ul.bullets { margin: .5rem 0 0; padding-left: 1.25rem; }
+ul.bullets li { margin-bottom: .5rem; }
+ul.skills li { display: flex; gap: 1rem; }
+ul.skills strong { font-weight: 500; flex: 0 0 8.5rem; }
+ul.skills span { font-size: inherit; }
 
 @media (max-width: 560px) {
   h1 { font-size: 2.25rem; }
