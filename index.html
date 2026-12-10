@@ -22,7 +22,7 @@
   <header>
     <a class="name" href="#top">Arun Shankar</a>
     <nav>
-      <a href="#work">Work</a>
+      <a href="#work">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
@@ -34,7 +34,6 @@
     <section class="intro">
       <div>
         <h1>Hello, I'm Arun.</h1>
-        <!-- TODO: replace with your own one-line bio -->
         <p>Data engineer with almost four years of PySpark experience on regulatory banking projects, now looking for my next PySpark role.</p>
         <p>Find me on <a href="https://github.com/thearuniyer">GitHub</a> and <a href="https://www.linkedin.com/in/thearuniyer">LinkedIn</a>, or <a href="mailto:i.arun@outlook.com">write to me</a>.</p>
       </div>
@@ -42,27 +41,37 @@
     </section>
 
     <section id="work">
-      <h2>Selected work</h2>
+      <h2>Key projects</h2>
 
       <article>
-        <h3>Geospatial Hotspot Analysis</h3>
+        <h3><a href="https://github.com/thearuniyer/geospatial-hotspot-pyspark">Geospatial Hotspot Analysis</a></h3>
         <p class="tags">PySpark · Spark SQL · Getis-Ord Gi* · NYC taxi data</p>
         <p>Finds statistically significant pickup hot spots in the NYC taxi dataset. Originally a Scala college project, I rebuilt it in PySpark with no Python UDFs. A full month of January 2009 taxi data (102,951 cells) runs in about 45 seconds on a laptop and flags 1,974 significant cells. Results are cross-checked against PySAL, with 23 automated tests and CI.</p>
-        <p><a href="https://thearuniyer.github.io/geospatial-hotspot-pyspark/">Project page</a> · <a href="https://github.com/thearuniyer/geospatial-hotspot-pyspark">Code</a></p>
+        <p><a href="https://thearuniyer.github.io/geospatial-hotspot-pyspark/">Website</a></p>
       </article>
 
       <article>
-        <h3>Premier League predictions</h3>
+        <h3><a href="https://github.com/thearuniyer/pl-predictor">Premier League predictions</a></h3>
         <p class="tags">Dixon-Coles · Monte Carlo · Backtesting</p>
         <p>Forecasts the rest of the Premier League season with a time-decayed Dixon-Coles model and 10,000 simulated seasons. It tracks its own out-of-sample predictions and backtests against FiveThirtyEight's SPI using Brier score, ranked probability score and log loss.</p>
-        <p><a href="https://thearuniyer.github.io/pl-predictor/">Project page</a> · <a href="https://github.com/thearuniyer/pl-predictor">Code</a></p>
+        <p><a href="https://thearuniyer.github.io/pl-predictor/">Website</a></p>
+      </article>
+
+      <article>
+        <h3><a href="https://github.com/thearuniyer/BiDirectional-Search-Pacman">Bidirectional Search in Pac-Man</a></h3>
+        <p class="tags">Python · Search algorithms · Meet in the Middle</p>
+        <p>Bidirectional (meet-in-the-middle) search in the Pac-Man domain, compared against BFS, DFS and A* across 19 layouts.</p>
+      </article>
+
+      <article>
+        <h3><a href="https://github.com/thearuniyer/Gradient-Descent-Survey">Gradient Descent Survey</a></h3>
+        <p class="tags">Python · Machine learning · Fashion-MNIST</p>
+        <p>A comparison of gradient descent optimizers, including RMSProp, Adam and AdaGrad, trained on the Fashion-MNIST dataset.</p>
       </article>
 
       <h3 class="sub">Earlier projects</h3>
       <ul class="plain">
         <li><a href="https://github.com/thearuniyer/ASL-Gesture-Classifier">ASL-to-text Flask app</a> <span>Random Forest, MLP and KNN on PoseNet keypoints, deployed on AWS EC2</span></li>
-        <li><a href="https://github.com/thearuniyer/BiDirectional-Search-Pacman">Bidirectional search in the Pacman domain</a> <span>Compared against BFS, DFS and A* across 19 layouts</span></li>
-        <li><a href="https://github.com/thearuniyer/Gradient-Descent-Survey">Gradient descent optimizer survey</a> <span>RMSProp, Adam, AdaGrad and others on Fashion MNIST</span></li>
         <li><a href="https://github.com/thearuniyer/gesture-recognition-matlab">Activity recognition with MyoBand</a> <span>Matlab feature extraction on raw sensor data</span></li>
       </ul>
     </section>
