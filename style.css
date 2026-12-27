@@ -58,8 +58,15 @@ header {
 nav { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.25rem; font-size: .95rem; }
 nav a { color: var(--muted); text-decoration: none; }
 nav a:hover { color: var(--text); }
-#theme { background: none; border: 0; color: var(--muted); font: inherit; cursor: pointer; padding: 0; }
-#theme:hover { color: var(--text); }
+#theme { position: absolute; top: 1rem; right: 1rem; width: 40px; height: 40px; display: grid; place-items: center; padding: 0; background: none; border: 1px solid var(--border); border-radius: 50%; color: var(--muted); cursor: pointer; }
+#theme:hover { color: var(--text); border-color: var(--accent); }
+#theme .sun { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) #theme .sun { display: block; }
+  :root:not([data-theme="light"]) #theme .moon { display: none; }
+}
+:root[data-theme="dark"] #theme .sun { display: block; }
+:root[data-theme="dark"] #theme .moon { display: none; }
 
 main { padding-top: 2.5rem; padding-bottom: 3rem; }
 section { margin-bottom: 3.25rem; }
@@ -110,3 +117,4 @@ ul.skills span { font-size: inherit; }
 .card p { font-size: .95rem; margin-bottom: .6rem; }
 .card .links { margin-top: auto; padding-top: .25rem; }
 @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+@media (max-width: 850px) { header { padding-top: 4rem; } }
