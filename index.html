@@ -61,41 +61,36 @@
     <section id="work">
       <h2>Key projects</h2>
 
-      <article>
-        <h3><a href="https://github.com/thearuniyer/geospatial-hotspot-pyspark">Geospatial Hotspot Analysis</a></h3>
-        <p class="tags">PySpark · Spark SQL · Getis-Ord Gi* · NYC taxi data</p>
-        <p>Finds statistically significant pickup hot spots in the NYC taxi dataset. Originally a Scala college project,
-          I rebuilt it in PySpark with no Python UDFs. A full month of January 2009 taxi data (102,951 cells) runs in
-          about 45 seconds on a laptop and flags 1,974 significant cells. Results are cross-checked against PySAL, with
-          23 automated tests and CI.</p>
-        <p><a href="https://thearuniyer.github.io/geospatial-hotspot-pyspark/">Website</a></p>
-      </article>
-
-      <article>
-        <h3><a href="https://github.com/thearuniyer/pl-predictor">Premier League predictions</a></h3>
-        <p class="tags">Dixon-Coles · Monte Carlo · Backtesting</p>
-        <p>Forecasts the rest of the Premier League season with a time-decayed Dixon-Coles model and 10,000 simulated
-          seasons. It tracks its own out-of-sample predictions and backtests against FiveThirtyEight's SPI using Brier
-          score, ranked probability score and log loss.</p>
-        <p><a href="https://thearuniyer.github.io/pl-predictor/">Website</a></p>
-      </article>
-
-      <article>
-        <h3><a href="https://github.com/thearuniyer/BiDirectional-Search-Pacman">Bidirectional Search in Pac-Man</a>
-        </h3>
-        <p class="tags">Python · Search algorithms · Meet in the Middle</p>
-        <p>Bidirectional (meet-in-the-middle) search in the Pac-Man domain, compared against BFS, DFS and A* across 19
-          layouts.</p>
-        <p><a href="https://thearuniyer.github.io/BiDirectional-Search-Pacman/">Website</a></p>
-      </article>
-
-      <article>
-        <h3><a href="https://github.com/thearuniyer/Gradient-Descent-Survey">Gradient Descent Survey</a></h3>
-        <p class="tags">Python · Machine learning · Fashion-MNIST</p>
-        <p>A comparison of gradient descent optimizers, including RMSProp, Adam and AdaGrad, trained on the
-          Fashion-MNIST dataset.</p>
-        <p><a href="https://thearuniyer.github.io/Gradient-Descent-Survey/">Website</a></p>
-      </article>
+      <div class="cards">
+        <article class="card">
+          <a class="thumb" href="https://thearuniyer.github.io/geospatial-hotspot-pyspark/" tabindex="-1"><img src="assets/img/projects/geospatial-hotspot-pyspark.webp" alt="Preview of the Geospatial Hotspot Analysis site: a heat grid of taxi pickups with a taxi on top" width="800" height="420" loading="lazy"></a>
+          <h3><a href="https://github.com/thearuniyer/geospatial-hotspot-pyspark">Geospatial Hotspot Analysis</a></h3>
+          <p class="tags">PySpark · Spark SQL · Getis-Ord Gi*</p>
+          <p>Finds statistically significant pickup hot spots in the NYC taxi dataset. Rebuilt from a Scala college project in PySpark with no Python UDFs. A full month of January 2009 data (102,951 cells) runs in about 45 seconds on a laptop and flags 1,974 significant cells, cross-checked against PySAL.</p>
+          <p class="links"><a href="https://thearuniyer.github.io/geospatial-hotspot-pyspark/">Website</a> · <a href="https://github.com/thearuniyer/geospatial-hotspot-pyspark">Code</a></p>
+        </article>
+        <article class="card">
+          <a class="thumb" href="https://thearuniyer.github.io/pl-predictor/" tabindex="-1"><img src="assets/img/projects/pl-predictor.webp" alt="Preview of the PL Predictor site: a title-odds leaderboard" width="800" height="420" loading="lazy"></a>
+          <h3><a href="https://github.com/thearuniyer/pl-predictor">Premier League predictions</a></h3>
+          <p class="tags">Dixon-Coles · Monte Carlo · Backtesting</p>
+          <p>Forecasts the rest of the Premier League season with a time-decayed Dixon-Coles model and 10,000 simulated seasons. Backtested against FiveThirtyEight's SPI using Brier score, ranked probability score and log loss.</p>
+          <p class="links"><a href="https://thearuniyer.github.io/pl-predictor/">Website</a> · <a href="https://github.com/thearuniyer/pl-predictor">Code</a></p>
+        </article>
+        <article class="card">
+          <a class="thumb" href="https://thearuniyer.github.io/BiDirectional-Search-Pacman/" tabindex="-1"><img src="assets/img/projects/bidirectional-search-pacman.webp" alt="Preview of the Bidirectional Search site: two search frontiers meeting in a maze" width="800" height="420" loading="lazy"></a>
+          <h3><a href="https://github.com/thearuniyer/BiDirectional-Search-Pacman">Bidirectional Search in Pac-Man</a></h3>
+          <p class="tags">Python · Search algorithms</p>
+          <p>Bidirectional (meet-in-the-middle) search in the Pac-Man domain, compared against BFS, DFS and A* across 19 layouts.</p>
+          <p class="links"><a href="https://thearuniyer.github.io/BiDirectional-Search-Pacman/">Website</a> · <a href="https://github.com/thearuniyer/BiDirectional-Search-Pacman">Code</a></p>
+        </article>
+        <article class="card">
+          <a class="thumb" href="https://thearuniyer.github.io/Gradient-Descent-Survey/" tabindex="-1"><img src="assets/img/projects/gradient-descent-survey.webp" alt="Preview of the Gradient Descent Survey site: descent paths converging on a minimum" width="800" height="420" loading="lazy"></a>
+          <h3><a href="https://github.com/thearuniyer/Gradient-Descent-Survey">Gradient Descent Survey</a></h3>
+          <p class="tags">Python · Machine learning · Fashion-MNIST</p>
+          <p>A comparison of gradient descent optimizers, including RMSProp, Adam and AdaGrad, trained on the Fashion-MNIST dataset.</p>
+          <p class="links"><a href="https://thearuniyer.github.io/Gradient-Descent-Survey/">Website</a> · <a href="https://github.com/thearuniyer/Gradient-Descent-Survey">Code</a></p>
+        </article>
+      </div>
 
       <h3 class="sub">Earlier projects</h3>
       <ul class="plain">
